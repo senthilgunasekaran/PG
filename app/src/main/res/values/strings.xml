@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PG Manager</string>
+    <string name="setup_title">Connect to your PG</string>
+    <string name="setup_body">Enter the address of your PG Manager website. You only do this once.</string>
+    <string name="setup_hint">e.g. mypg.infinityfreeapp.com</string>
+    <string name="setup_button">Open my PG</string>
+    <string name="setup_examples">Website on hosting:\nmypg.infinityfreeapp.com\n\nXAMPP on your computer (same Wi-Fi):\n192.168.1.5/pg-manager\nFind your computer\'s address by running ipconfig in Command Prompt (IPv4 Address).</string>
+    <string name="error_empty">Enter your website address.</string>
+    <string name="error_localhost">On a phone, localhost means the phone itself. Use your computer\'s Wi-Fi address instead, for example 192.168.1.5/pg-manager.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#0F3D3E</color>
+    <color name="teal2">#136F63</color>
+    <color name="paper">#F3F7F5</color>
+    <color name="ink">#17252B</color>
+    <color name="marigold">#F2A93B</color>
+    <color name="icon_bg">#0F3D3E</color>
+</resources>

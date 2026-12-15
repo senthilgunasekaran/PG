@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; background: #0F3D3E; color: #CFE3DE; font-family: sans-serif; }
+  .box { padding: 28px; }
+  h1 { color: #fff; font-size: 26px; margin: 0 0 10px; }
+  p { line-height: 1.5; margin: 0 0 12px; }
+  code { color: #F2A93B; word-break: break-all; }
+  a { display: block; text-align: center; text-decoration: none; padding: 15px; border-radius: 12px; font-weight: bold; margin-top: 14px; }
+  .retry { background: #F2A93B; color: #0F3D3E; }
+  .change { border: 1.5px solid #4E7A76; color: #fff; }
+  ul { padding-left: 18px; line-height: 1.6; }
+</style></head>
+<body><div class="box">
+  <h1>Can't reach your PG</h1>
+  <p>The app couldn't open <code id="u"></code></p>
+  <ul>
+    <li>Check that the phone has internet.</li>
+    <li>Using XAMPP? Keep the computer on, Apache and MySQL started, and the phone on the same Wi-Fi.</li>
+    <li>New hosting address? It can take up to a day to start working.</li>
+  </ul>
+  <a class="retry" href="pgapp://retry">Try again</a>
+  <a class="change" href="pgapp://settings">Change website address</a>
+</div>
+<script>document.getElementById('u').textContent = new URLSearchParams(location.search).get('u') || 'your website';</script>
+</body></html>

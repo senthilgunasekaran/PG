@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.pgmanager.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.pgmanager.app'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+        // Optional: put your website address here so the app opens it straight away.
+        // Leave it empty and the app asks for the address on first launch.
+        buildConfigField 'String', 'DEFAULT_URL', '""'
+    }
+
+    buildFeatures { buildConfig true }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signed with the debug key so the APK installs without extra setup.
+            // For the Play Store, create your own key in Android Studio: Build > Generate Signed Bundle / APK.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
